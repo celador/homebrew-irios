@@ -1,6 +1,6 @@
 cask "irios" do
-  version "1.0.4,161"
-  sha256 "9b023c1a8aae1cc8c8c6f0661482e1630eeb17b82675ce0ec7a8789ba415e079"
+  version "1.0.4,172"
+  sha256 "5bdadfe5deb0966f2e1f3a935ff4d11df8639e05582c6a648f3bb126de098910"
 
   url "https://irios.cloud/mac/Irios-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Irios"
